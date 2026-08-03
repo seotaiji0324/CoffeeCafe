@@ -792,12 +792,12 @@ h2 em {
 
 @keyframes heroSlideOne {
   0%,
-  46% {
+  40% {
     opacity: 1;
     transform: scale(1.01);
   }
   50%,
-  96% {
+  90% {
     opacity: 0;
     transform: scale(1.045);
   }
@@ -809,12 +809,12 @@ h2 em {
 
 @keyframes heroSlideTwo {
   0%,
-  46% {
+  40% {
     opacity: 0;
     transform: scale(1.045);
   }
   50%,
-  96% {
+  90% {
     opacity: 1;
     transform: scale(1.01);
   }
