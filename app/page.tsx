@@ -1,42 +1,49 @@
-const coffees = [
+const milkMenu = [
   {
     number: "01",
-    name: "서태지 시그니처",
-    english: "SEO TAIJI SIGNATURE",
-    description: "다크초콜릿의 깊이, 구운 아몬드의 고소함, 긴 캐러멜 여운이 조화로운 시그니처 블렌드",
-    note: "DARK CHOCOLATE · ALMOND · CARAMEL",
+    name: "클래식 밀크",
+    english: "CLASSIC MILK",
+    description: "우유 본연의 담백하고 부드러운 맛을 천천히 즐기는 한 잔",
+    tone: "classic",
   },
   {
     number: "02",
-    name: "골든 크레마",
-    english: "GOLDEN CREMA",
-    description: "부드러운 크레마와 브라운 슈거의 단맛을 섬세하게 살린 우아한 에스프레소",
-    note: "BROWN SUGAR · CACAO · SILKY",
+    name: "딸기 구름 밀크",
+    english: "STRAWBERRY CLOUD",
+    description: "산뜻한 딸기와 포근한 우유가 만나 기분까지 말랑해지는 맛",
+    tone: "berry",
   },
   {
     number: "03",
-    name: "문라이트 디카페인",
-    english: "MOONLIGHT DECAF",
-    description: "시간에 구애받지 않고 편안하게 즐기는, 은은한 코코아와 견과의 균형 잡힌 한 잔",
-    note: "COCOA · WALNUT · MELLOW",
+    name: "흑임자 크림 밀크",
+    english: "BLACK SESAME CREAM",
+    description: "고소한 흑임자와 우유 크림을 차분하게 겹쳐 만든 깊은 풍미",
+    tone: "sesame",
+  },
+  {
+    number: "04",
+    name: "따뜻한 밀크티",
+    english: "WARM MILK TEA",
+    description: "은은한 차 향과 따뜻한 우유가 하루의 속도를 낮춰주는 한 잔",
+    tone: "tea",
   },
 ];
 
-const values = [
+const familyMoments = [
   {
-    number: "01",
-    title: "정직한 원두",
-    body: "산지의 개성이 선명한 원두를 고르고, 가장 아름다운 향의 순간을 찾아 로스팅합니다.",
+    age: "FOR KIDS",
+    title: "아이에게는\n말랑한 오후",
+    body: "좋아하는 우유를 고르고, 가족과 마주 앉아 마음껏 웃는 시간.",
   },
   {
-    number: "02",
-    title: "섬세한 한 잔",
-    body: "온도와 시간, 추출의 작은 차이까지 세심하게 다듬어 매일 한결같은 맛을 전합니다.",
+    age: "FOR US",
+    title: "우리에게는\n느긋한 쉼표",
+    body: "바쁜 하루 사이 잠시 멈춰, 부드러운 한 잔으로 숨을 고르는 시간.",
   },
   {
-    number: "03",
-    title: "우아한 쉼",
-    body: "좋은 커피와 편안한 대화가 자연스럽게 머무는, 모두를 위한 공간을 만듭니다.",
+    age: "FOR PARENTS",
+    title: "부모님에게는\n다정한 안부",
+    body: "오랜 이야기에도 잘 어울리는 편안함으로 마음을 나누는 시간.",
   },
 ];
 
@@ -48,28 +55,22 @@ export default function Home() {
       </a>
 
       <section className="hero" id="home" aria-labelledby="hero-title">
-        <div className="hero-image hero-image-one" role="img" aria-label="높은 천장과 따뜻한 조명의 서태지커피 공간" />
-        <div className="hero-image hero-image-two" role="img" aria-label="우드 카운터가 돋보이는 서태지커피 바" />
-        <div className="hero-shade" />
-
         <header className="site-header">
-          <a className="brand header-brand" href="#home" aria-label="서태지커피 홈">
-            <img className="brand-logo" src="/music-god-logo.png" alt="" />
-            <span className="brand-divider" aria-hidden="true" />
-            <span className="brand-portrait">
-              <img src="/seotaiji-portrait.jpg" alt="" />
+          <a className="brand" href="#home" aria-label="서태지우유 홈">
+            <span className="brand-mark" aria-hidden="true">
+              <span>ㅅㅌㅈ</span>
             </span>
             <span className="brand-wordmark">
-              <span>서태지커피</span>
-              <small>SEO TAIJI COFFEE</small>
+              <strong>서태지우유</strong>
+              <small>SEOTAEJI MILK CAFE</small>
             </span>
           </a>
 
           <nav className="desktop-nav" aria-label="주요 메뉴">
-            <a href="#menu">메뉴</a>
-            <a href="#story">브랜드</a>
-            <a href="#experience">공간</a>
-            <a className="nav-visit" href="#visit">방문 안내</a>
+            <a href="#story">우리 이야기</a>
+            <a href="#menu">우유 메뉴</a>
+            <a href="#space">공간</a>
+            <a className="nav-button" href="#welcome">함께 쉬어가기</a>
           </nav>
 
           <details className="mobile-menu">
@@ -78,190 +79,200 @@ export default function Home() {
               <span />
             </summary>
             <nav aria-label="모바일 메뉴">
-              <a href="#menu">메뉴</a>
-              <a href="#story">브랜드</a>
-              <a href="#experience">공간</a>
-              <a href="#visit">방문 안내</a>
+              <a href="#story">우리 이야기</a>
+              <a href="#menu">우유 메뉴</a>
+              <a href="#space">공간</a>
+              <a href="#welcome">함께 쉬어가기</a>
             </nav>
           </details>
         </header>
 
-        <div className="hero-content" id="main-content">
-          <p className="eyebrow light">A MOMENT, PERFECTLY BREWED</p>
-          <h1 id="hero-title">
-            깊이 있는 커피,
-            <br />
-            <em>우아한 순간</em>
-          </h1>
-          <p className="hero-copy">
-            바쁜 하루 사이, 온전히 나에게 집중하는 시간.
-            <br />
-            서태지커피가 한 잔의 깊은 여운을 전합니다.
-          </p>
-          <div className="hero-actions">
-            <a className="button button-gold" href="#menu">
-              시그니처 메뉴 보기
-            </a>
-            <a className="text-link light-link" href="#story">
-              우리의 이야기 <span aria-hidden="true">↘</span>
-            </a>
+        <div className="hero-inner" id="main-content">
+          <div className="hero-copy-wrap">
+            <p className="eyebrow"><span /> MILK FOR EVERYONE</p>
+            <h1 id="hero-title">
+              한 잔의 우유,
+              <br />
+              <em>온 가족의 쉼표.</em>
+            </h1>
+            <p className="hero-copy">
+              열 살의 설렘부터 일흔의 여유까지.
+              <br />
+              우유를 좋아하는 모두가 편안해지는 카페입니다.
+            </p>
+            <div className="hero-actions">
+              <a className="button button-primary" href="#menu">우유 메뉴 만나기</a>
+              <a className="round-link" href="#story" aria-label="브랜드 이야기 보기">
+                <span>이야기 보기</span>
+                <b aria-hidden="true">↓</b>
+              </a>
+            </div>
+          </div>
+
+          <div className="hero-visual" aria-label="우유와 케이크가 놓인 푸른 테이블">
+            <div className="hero-photo-frame">
+              <img src="/milk-cake.jpg" alt="푸른 테이블 위의 우유 한 잔과 케이크" />
+            </div>
+            <div className="hero-sticker" aria-hidden="true">
+              <span>10 — 70</span>
+              <strong>ALL AGES</strong>
+              <small>WELCOME</small>
+            </div>
+            <div className="hero-sun" aria-hidden="true" />
+            <p className="photo-credit">MILK, CAKE &amp; A SLOW AFTERNOON</p>
           </div>
         </div>
 
-        <div className="hero-bottom" aria-hidden="true">
-          <span>SEOUL · KOREA</span>
-          <span className="scroll-line" />
-          <span>SCROLL TO DISCOVER</span>
+        <div className="hero-marquee" aria-hidden="true">
+          <span>SOFT &amp; WARM</span><b>●</b>
+          <span>FOR EVERY GENERATION</span><b>●</b>
+          <span>MILK MAKES A MOMENT</span><b>●</b>
+          <span>SOFT &amp; WARM</span>
         </div>
       </section>
 
-      <section className="intro section-pad" aria-labelledby="intro-title">
-        <div className="section-kicker">
-          <span>01</span>
-          <span>SIGNATURE PHILOSOPHY</span>
-        </div>
-        <div className="intro-grid">
-          <h2 id="intro-title">
-            좋은 커피는
+      <section className="story section" id="story" aria-labelledby="story-title">
+        <div className="story-heading">
+          <p className="section-number">01 / OUR STORY</p>
+          <h2 id="story-title">
+            우유를 좋아하는 마음만 있으면,
             <br />
-            <em>오래 기억됩니다.</em>
+            <em>모두 같은 단골입니다.</em>
           </h2>
-          <div className="intro-copy">
+        </div>
+        <div className="story-content">
+          <div className="story-note" aria-hidden="true">
+            <span className="note-drop" />
+            <p>TAKE A BREATH.<br />STAY A LITTLE LONGER.</p>
+          </div>
+          <div className="story-text">
             <p>
-              누구나 편안하게 즐길 수 있지만, 한 모금마다 새로운 깊이를 발견할 수 있는 커피.
-              서태지커피는 익숙함 안에 섬세한 차이를 담습니다.
+              서태지우유는 잘 만든 우유 한 잔과 함께 누구나 편안하게 머무는
+              시간을 생각합니다. 아이의 웃음도, 부모님의 긴 이야기도,
+              혼자만의 조용한 오후도 자연스럽게 어울리는 곳.
             </p>
             <p>
-              원두가 가진 고유한 향부터 손끝의 온도까지. 작은 디테일을 놓치지 않는 태도가
-              평범한 하루를 특별한 순간으로 바꾼다고 믿습니다.
+              무엇을 서두르지 않아도 괜찮아요. 좋아하는 한 잔을 곁에 두고
+              오늘의 마음이 부드러워질 때까지 천천히 쉬어가세요.
             </p>
+            <div className="age-tags" aria-label="모든 세대를 위한 카페">
+              <span>아이와 함께</span>
+              <span>친구와 함께</span>
+              <span>부모님과 함께</span>
+            </div>
           </div>
         </div>
       </section>
 
       <section className="menu-section" id="menu" aria-labelledby="menu-title">
-        <div className="section-pad">
-          <div className="menu-heading">
+        <div className="section menu-inner">
+          <div className="menu-top">
             <div>
-              <p className="eyebrow">OUR SIGNATURE</p>
-              <h2 id="menu-title">취향을 완성하는 커피</h2>
+              <p className="section-number light-number">02 / MILK MENU</p>
+              <h2 id="menu-title">오늘 마음에 맞는<br /><em>부드러운 한 잔</em></h2>
             </div>
             <p>
-              깊고 묵직한 풍미부터 부드러운 여운까지,
-              <br />
-              오늘의 기분에 맞는 한 잔을 만나보세요.
+              담백하게, 달콤하게, 고소하게.<br />
+              익숙한 우유를 네 가지 기분으로 만나보세요.
             </p>
           </div>
 
-          <div className="coffee-list">
-            {coffees.map((coffee) => (
-              <article className="coffee-card" key={coffee.number}>
-                <span className="coffee-number">{coffee.number}</span>
-                <div className="coffee-emblem" aria-hidden="true">
-                  <span>{coffee.number}</span>
+          <div className="menu-grid">
+            {milkMenu.map((milk) => (
+              <article className={`milk-card ${milk.tone}`} key={milk.number}>
+                <div className="milk-card-top">
+                  <span>{milk.number}</span>
+                  <small>{milk.english}</small>
                 </div>
-                <div className="coffee-title">
-                  <p>{coffee.english}</p>
-                  <h3>{coffee.name}</h3>
+                <div className="drink-art" aria-hidden="true">
+                  <span className="glass"><i /></span>
+                  <span className="bubble bubble-one" />
+                  <span className="bubble bubble-two" />
                 </div>
-                <p className="coffee-description">{coffee.description}</p>
-                <p className="coffee-note">{coffee.note}</p>
+                <h3>{milk.name}</h3>
+                <p>{milk.description}</p>
               </article>
             ))}
           </div>
+          <p className="menu-caption">※ 메뉴 구성은 카페의 실제 운영 메뉴에 맞게 자유롭게 바꿀 수 있습니다.</p>
         </div>
       </section>
 
-      <section className="story-section section-pad" id="story" aria-labelledby="story-title">
-        <div className="story-visual" aria-hidden="true">
-          <div className="story-arch">
-            <img className="story-coffee-photo" src="/signature-coffee-photo.png" alt="" />
+      <section className="space-section" id="space" aria-labelledby="space-title">
+        <div className="section space-grid">
+          <div className="space-photo-wrap">
+            <div className="space-photo">
+              <img src="/milk-cafe-interior.jpg" alt="나무 가구와 식물이 어우러진 편안한 카페 공간" />
+            </div>
+            <div className="space-seal" aria-hidden="true">
+              <span>WELCOME</span>
+              <b>♡</b>
+              <small>TAKE YOUR TIME</small>
+            </div>
           </div>
-          <div className="visual-caption">
-            <span>EST.</span>
-            <span>SEOUL</span>
-          </div>
-        </div>
-
-        <div className="story-copy">
-          <p className="eyebrow">THE STORY OF SEO TAIJI COFFEE</p>
-          <h2 id="story-title">
-            한 잔에 담긴
-            <br />
-            <em>진심과 품격</em>
-          </h2>
-          <p>
-            서태지커피는 세대와 취향을 넘어 누구에게나 오래 기억되는 커피를 꿈꿉니다.
-            과하지 않은 우아함, 편안함 속의 품격, 그리고 매일 찾고 싶은 깊은 맛을 한 잔에
-            담았습니다.
-          </p>
-          <p>
-            처음 커피를 마시는 분에게는 부드러운 설렘을, 오래 커피를 사랑해 온 분에게는
-            섬세한 발견을 전하겠습니다.
-          </p>
-          <a className="text-link dark-link" href="#experience">
-            서태지커피의 공간 <span aria-hidden="true">↘</span>
-          </a>
-        </div>
-      </section>
-
-      <section className="experience-section" id="experience" aria-labelledby="experience-title">
-        <div className="section-pad">
-          <div className="section-kicker dark-kicker">
-            <span>02</span>
-            <span>THE SEO TAIJI EXPERIENCE</span>
-          </div>
-          <div className="experience-heading">
-            <h2 id="experience-title">
-              커피를 마시는 시간이
+          <div className="space-copy">
+            <p className="section-number">03 / OUR SPACE</p>
+            <h2 id="space-title">
+              나란히 앉아
               <br />
-              <em>더 아름다워지도록</em>
+              <em>천천히 쉬어가는 곳</em>
             </h2>
             <p>
-              맛, 향, 공간의 온도가 하나의 경험이 되는 곳.
-              <br />
-              잠시 머무는 순간까지 세심하게 디자인합니다.
+              세대가 달라도 편안함을 느끼는 방식은 닮아 있습니다.
+              따뜻한 빛, 부드러운 색, 자연스럽게 이어지는 대화.
+              서태지우유가 바라는 공간의 모습입니다.
             </p>
+            <div className="space-points">
+              <span><b>01</b> 함께 머무는 넉넉한 마음</span>
+              <span><b>02</b> 오래 있어도 편안한 분위기</span>
+              <span><b>03</b> 누구에게나 다정한 환대</span>
+            </div>
           </div>
+        </div>
+      </section>
 
-          <div className="values-grid">
-            {values.map((value) => (
-              <article key={value.number}>
-                <span>{value.number}</span>
-                <h3>{value.title}</h3>
-                <p>{value.body}</p>
+      <section className="family-section" aria-labelledby="family-title">
+        <div className="section">
+          <div className="family-heading">
+            <p className="section-number">04 / FAMILY MOMENTS</p>
+            <h2 id="family-title">세대마다 다른 하루,<br /><em>함께라서 같은 온도</em></h2>
+          </div>
+          <div className="family-grid">
+            {familyMoments.map((moment, index) => (
+              <article key={moment.age}>
+                <span className="family-index">0{index + 1}</span>
+                <small>{moment.age}</small>
+                <h3>{moment.title.split("\n").map((line) => <span key={line}>{line}</span>)}</h3>
+                <p>{moment.body}</p>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="visit-section" id="visit" aria-labelledby="visit-title">
-        <div className="visit-panel">
-          <p className="eyebrow">VISIT SEO TAIJI COFFEE</p>
-          <h2 id="visit-title">
-            당신의 하루에
-            <br />
-            <em>우아한 쉼표를</em>
-          </h2>
-          <p className="visit-copy">
-            서태지커피의 첫 공간을 준비하고 있습니다.
-            <br />
-            매장 소식은 공식 채널을 통해 가장 먼저 안내해 드립니다.
-          </p>
-          <a className="button button-dark" href="#home">
-            처음으로 돌아가기
-          </a>
-        </div>
+      <section className="welcome" id="welcome" aria-labelledby="welcome-title">
+        <div className="welcome-orbit orbit-one" aria-hidden="true" />
+        <div className="welcome-orbit orbit-two" aria-hidden="true" />
+        <p className="section-number">COME AS YOU ARE</p>
+        <h2 id="welcome-title">
+          오늘은 누구와
+          <br />
+          <em>우유 한 잔 할까요?</em>
+        </h2>
+        <p>가족과, 친구와, 또는 나 자신과. 편안한 마음만 가지고 오세요.</p>
+        <a className="button button-dark" href="#home">서태지우유 만나기 <span aria-hidden="true">↑</span></a>
       </section>
 
       <footer className="site-footer">
-        <a className="brand footer-brand" href="#home" aria-label="서태지커피 홈">
-          <img className="brand-logo" src="/music-god-logo.png" alt="" />
-          <span className="brand-name">서태지커피</span>
+        <a className="brand footer-brand" href="#home" aria-label="서태지우유 홈으로">
+          <span className="brand-mark" aria-hidden="true"><span>ㅅㅌㅈ</span></span>
+          <span className="brand-wordmark">
+            <strong>서태지우유</strong>
+            <small>SEOTAEJI MILK CAFE</small>
+          </span>
         </a>
-        <p>한 잔의 깊이, 오래 남는 품격.</p>
-        <p className="copyright">© 2026 SEO TAIJI COFFEE. ALL RIGHTS RESERVED.</p>
+        <p>우유를 좋아하는 모든 마음을 위한 편안한 카페</p>
+        <small>© SEOTAEJI MILK CAFE</small>
       </footer>
     </main>
   );
