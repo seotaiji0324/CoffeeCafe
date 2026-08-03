@@ -1,10 +1,20 @@
 import type { Metadata } from "next";
+import { Geist } from "next/font/google";
 import "./globals.css";
 
+const geist = Geist({
+  variable: "--font-geist",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  title: "서태지우유 | 한 잔의 우유, 온 가족의 쉼표",
+  title: "서태지커피 | 깊이 있는 커피, 우아한 순간",
   description:
-    "열 살의 설렘부터 일흔의 여유까지, 우유를 좋아하는 모두가 편안하게 쉬어가는 서태지우유 카페입니다.",
+    "세대와 취향을 넘어 오래 기억되는 한 잔. 고급스럽고 우아한 커피 경험을 전하는 서태지커피입니다.",
+  icons: {
+    icon: "/music-god-logo.png",
+    shortcut: "/music-god-logo.png",
+  },
 };
 
 export default function RootLayout({
@@ -14,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body>{children}</body>
+      <body className={geist.variable}>{children}</body>
     </html>
   );
 }
