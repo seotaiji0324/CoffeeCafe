@@ -50,6 +50,7 @@ export default function Home() {
       <section className="hero" id="home" aria-labelledby="hero-title">
         <div className="hero-image" role="img" aria-label="따뜻한 조명 아래 놓인 서태지커피의 검은 커피 잔" />
         <div className="hero-shade" />
+        <div className="hero-flash" aria-hidden="true" />
 
         <header className="site-header">
           <a className="brand header-brand" href="#home" aria-label="서태지커피 홈">
@@ -174,12 +175,7 @@ export default function Home() {
       <section className="story-section section-pad" id="story" aria-labelledby="story-title">
         <div className="story-visual" aria-hidden="true">
           <div className="story-arch">
-            <span className="steam steam-one" />
-            <span className="steam steam-two" />
-            <span className="cup">
-              <span className="cup-handle" />
-            </span>
-            <span className="saucer" />
+            <img className="story-coffee-photo" src="/signature-coffee-photo.png" alt="" />
           </div>
           <div className="visual-caption">
             <span>EST.</span>

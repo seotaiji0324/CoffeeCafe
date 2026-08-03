@@ -72,6 +72,19 @@ a {
   inset: 0;
 }
 
+.hero-flash {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 68% 30%, rgba(255, 250, 231, 0.88) 0%, rgba(255, 228, 179, 0.36) 24%, transparent 58%),
+    rgba(255, 244, 218, 0.18);
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: cameraFlash 30s linear infinite;
+}
+
 .hero-image {
   background: url("/seotaeji-coffee-hero.png") center center / cover no-repeat;
   transform: scale(1.01);
@@ -560,86 +573,26 @@ h2 em {
   height: 550px;
   overflow: hidden;
   border-radius: 220px 220px 0 0;
-  background:
-    radial-gradient(circle at 50% 30%, rgba(233, 218, 189, 0.28), transparent 34%),
-    linear-gradient(145deg, #28201a, #100d0b 68%);
+  background: #100d0b;
 }
 
 .story-arch::before {
   position: absolute;
-  right: -18%;
-  bottom: -10%;
-  width: 78%;
-  height: 34%;
-  border-radius: 50%;
-  background: rgba(196, 160, 104, 0.12);
+  z-index: 1;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(16, 11, 8, 0.08), rgba(16, 11, 8, 0.26)),
+    radial-gradient(circle at 70% 56%, transparent 22%, rgba(16, 11, 8, 0.22) 78%);
   content: "";
-  transform: rotate(-8deg);
+  pointer-events: none;
 }
 
-.cup {
-  position: absolute;
-  right: 18%;
-  bottom: 19%;
-  width: 190px;
-  height: 126px;
-  border: 1px solid rgba(223, 194, 143, 0.8);
-  border-radius: 15px 15px 80px 80px;
-  background: linear-gradient(110deg, #33261d, #b78c50 48%, #3c2b1e 78%);
-  box-shadow: inset 0 8px 12px rgba(12, 8, 6, 0.8), 0 26px 40px rgba(0, 0, 0, 0.36);
-}
-
-.cup::before {
-  position: absolute;
-  top: 7px;
-  right: 11px;
-  left: 11px;
-  height: 22px;
-  border-radius: 50%;
-  background: #25140c;
-  box-shadow: inset 0 4px 5px #a96c30;
-  content: "";
-}
-
-.cup-handle {
-  position: absolute;
-  z-index: -1;
-  top: 27px;
-  right: -61px;
-  width: 76px;
-  height: 68px;
-  border: 15px solid #8e6739;
-  border-left: 0;
-  border-radius: 0 52px 52px 0;
-}
-
-.saucer {
-  position: absolute;
-  right: 8%;
-  bottom: 13%;
-  width: 310px;
-  height: 54px;
-  border: 1px solid #936d3d;
-  border-radius: 50%;
-  background: linear-gradient(#2f241c, #0f0c0a);
-}
-
-.steam {
-  position: absolute;
-  right: 33%;
-  bottom: 42%;
-  width: 36px;
-  height: 118px;
-  border-left: 2px solid rgba(231, 214, 182, 0.24);
-  border-radius: 50%;
-  transform: rotate(14deg);
-}
-
-.steam-two {
-  right: 27%;
-  bottom: 44%;
-  height: 90px;
-  transform: rotate(-7deg);
+.story-coffee-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% center;
+  transform: scale(1.025);
 }
 
 .visual-caption {
@@ -832,6 +785,26 @@ h2 em {
   to {
     opacity: 1;
     transform: scale(1.01);
+  }
+}
+
+@keyframes cameraFlash {
+  0%,
+  0.12% {
+    opacity: 0;
+  }
+  0.2% {
+    opacity: 0.78;
+  }
+  0.38% {
+    opacity: 0.08;
+  }
+  0.55% {
+    opacity: 0.42;
+  }
+  0.92%,
+  100% {
+    opacity: 0;
   }
 }
 
@@ -1181,24 +1154,6 @@ h2 em {
 
   .story-arch {
     height: 330px;
-  }
-
-  .cup {
-    right: 18%;
-    width: 140px;
-    height: 94px;
-  }
-
-  .cup-handle {
-    right: -48px;
-    width: 60px;
-    height: 52px;
-    border-width: 11px;
-    border-left: 0;
-  }
-
-  .saucer {
-    width: 220px;
   }
 
   .visit-section {
