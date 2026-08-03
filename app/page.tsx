@@ -48,7 +48,8 @@ export default function Home() {
       </a>
 
       <section className="hero" id="home" aria-labelledby="hero-title">
-        <div className="hero-image" role="img" aria-label="따뜻한 조명 아래 놓인 서태지커피의 검은 커피 잔" />
+        <div className="hero-image hero-image-one" role="img" aria-label="높은 천장과 따뜻한 조명의 서태지커피 공간" />
+        <div className="hero-image hero-image-two" role="img" aria-label="우드 카운터가 돋보이는 서태지커피 바" />
         <div className="hero-shade" />
         <div className="hero-flash" aria-hidden="true" />
 

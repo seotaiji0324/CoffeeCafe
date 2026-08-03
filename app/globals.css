@@ -82,13 +82,26 @@ a {
     rgba(255, 244, 218, 0.18);
   mix-blend-mode: screen;
   opacity: 0;
-  animation: cameraFlash 30s linear infinite;
+  animation: cameraFlash 10s linear infinite;
 }
 
 .hero-image {
-  background: url("/seotaeji-coffee-hero.png") center center / cover no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   transform: scale(1.01);
-  animation: heroReveal 1.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+.hero-image-one {
+  background-image: url("/main-shop-1.jpg");
+  animation: heroSlideOne 20s ease-in-out infinite;
+}
+
+.hero-image-two {
+  background-image: url("/main-shop-2.jpg");
+  opacity: 0;
+  animation: heroSlideTwo 20s ease-in-out infinite;
 }
 
 .hero-shade {
@@ -777,32 +790,54 @@ h2 em {
   }
 }
 
-@keyframes heroReveal {
-  from {
-    opacity: 0.55;
-    transform: scale(1.06);
+@keyframes heroSlideOne {
+  0%,
+  46% {
+    opacity: 1;
+    transform: scale(1.01);
   }
-  to {
+  50%,
+  96% {
+    opacity: 0;
+    transform: scale(1.045);
+  }
+  100% {
     opacity: 1;
     transform: scale(1.01);
   }
 }
 
+@keyframes heroSlideTwo {
+  0%,
+  46% {
+    opacity: 0;
+    transform: scale(1.045);
+  }
+  50%,
+  96% {
+    opacity: 1;
+    transform: scale(1.01);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.045);
+  }
+}
+
 @keyframes cameraFlash {
   0%,
-  0.12% {
+  92% {
     opacity: 0;
   }
-  0.2% {
+  94% {
     opacity: 0.78;
   }
-  0.38% {
+  96% {
     opacity: 0.08;
   }
-  0.55% {
+  97.5% {
     opacity: 0.42;
   }
-  0.92%,
   100% {
     opacity: 0;
   }
