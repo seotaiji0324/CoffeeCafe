@@ -51,7 +51,6 @@ export default function Home() {
         <div className="hero-image hero-image-one" role="img" aria-label="높은 천장과 따뜻한 조명의 서태지커피 공간" />
         <div className="hero-image hero-image-two" role="img" aria-label="우드 카운터가 돋보이는 서태지커피 바" />
         <div className="hero-shade" />
-        <div className="hero-flash" aria-hidden="true" />
 
         <header className="site-header">
           <a className="brand header-brand" href="#home" aria-label="서태지커피 홈">

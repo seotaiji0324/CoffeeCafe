@@ -72,19 +72,6 @@ a {
   inset: 0;
 }
 
-.hero-flash {
-  position: absolute;
-  z-index: 2;
-  inset: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 68% 30%, rgba(255, 250, 231, 0.88) 0%, rgba(255, 228, 179, 0.36) 24%, transparent 58%),
-    rgba(255, 244, 218, 0.18);
-  mix-blend-mode: screen;
-  opacity: 0;
-  animation: cameraFlash 10s linear infinite;
-}
-
 .hero-image {
   background-position: center;
   background-size: cover;
@@ -821,25 +808,6 @@ h2 em {
   100% {
     opacity: 0;
     transform: scale(1.045);
-  }
-}
-
-@keyframes cameraFlash {
-  0%,
-  92% {
-    opacity: 0;
-  }
-  94% {
-    opacity: 0.78;
-  }
-  96% {
-    opacity: 0.08;
-  }
-  97.5% {
-    opacity: 0.42;
-  }
-  100% {
-    opacity: 0;
   }
 }
 
