@@ -52,9 +52,16 @@ export default function Home() {
         <div className="hero-shade" />
 
         <header className="site-header">
-          <a className="brand" href="#home" aria-label="서태지커피 홈">
-            <span className="brand-mark">STJ</span>
-            <span className="brand-name">서태지커피</span>
+          <a className="brand header-brand" href="#home" aria-label="서태지커피 홈">
+            <img className="brand-logo" src="/music-god-logo.png" alt="" />
+            <span className="brand-divider" aria-hidden="true" />
+            <span className="brand-portrait">
+              <img src="/seotaiji-portrait.jpg" alt="" />
+            </span>
+            <span className="brand-wordmark">
+              <span>서태지커피</span>
+              <small>SEO TAIJI COFFEE</small>
+            </span>
           </a>
 
           <nav className="desktop-nav" aria-label="주요 메뉴">
@@ -254,7 +261,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <a className="brand footer-brand" href="#home" aria-label="서태지커피 홈">
-          <span className="brand-mark">STJ</span>
+          <img className="brand-logo" src="/music-god-logo.png" alt="" />
           <span className="brand-name">서태지커피</span>
         </a>
         <p>한 잔의 깊이, 오래 남는 품격.</p>
