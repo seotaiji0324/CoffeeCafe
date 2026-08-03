@@ -73,8 +73,8 @@ a {
 }
 
 .hero-image {
-  background-position: center;
-  background-size: cover;
+  background-color: #120d0a;
+  background-position: right 5vw center;
   background-repeat: no-repeat;
   transform: scale(1.01);
   will-change: opacity, transform;
@@ -82,11 +82,13 @@ a {
 
 .hero-image-one {
   background-image: url("/main-shop-1.jpg");
+  background-size: min(68vw, 740px) auto;
   animation: heroSlideOne 20s ease-in-out infinite;
 }
 
 .hero-image-two {
   background-image: url("/main-shop-2.jpg");
+  background-size: min(52vw, 420px) auto;
   opacity: 0;
   animation: heroSlideTwo 20s ease-in-out infinite;
 }
@@ -849,7 +851,15 @@ h2 em {
   }
 
   .hero-image {
-    background-position: 62% center;
+    background-position: center 38%;
+  }
+
+  .hero-image-one {
+    background-size: min(88vw, 620px) auto;
+  }
+
+  .hero-image-two {
+    background-size: min(78vw, 400px) auto;
   }
 
   .hero-shade {
@@ -1059,7 +1069,15 @@ h2 em {
   }
 
   .hero-image {
-    background-position: 66% center;
+    background-position: center 34%;
+  }
+
+  .hero-image-one {
+    background-size: min(112vw, 440px) auto;
+  }
+
+  .hero-image-two {
+    background-size: min(96vw, 340px) auto;
   }
 
   .hero-shade {
